@@ -6,5 +6,12 @@ An introduction to building a data science discipline at a startup. This project
 - [Web Book](https://bgweber.github.io/)
 - [Print Book](https://www.amazon.com/dp/1983057975)
 
+## Newer Books
+
+Both are free to read online:
+
+- [Making Games with Data](https://bgweber.github.io/GameDataBook/) covers game analytics, player simulation, and A/B testing.
+- [Machine Learning in Mobile AdTech](https://bgweber.github.io/AdtechBook/) covers demand-side platforms and real-time bidding.
+
 
 ![Cover](https://cdn-images-1.medium.com/max/800/1*0mjAmlBD86uyl-rmb7cOww.png)
